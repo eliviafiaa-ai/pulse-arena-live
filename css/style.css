@@ -74,4 +74,4 @@ h2{font-size:40px;font-weight:900;letter-spacing:.12em;margin-bottom:18px}
 @media (max-width:560px){#hud-objective{font-size:11px;white-space:normal}}
 
 .live-status{text-align:center;color:#7fe7ff;font-weight:800;font-size:14px;margin:10px 0 2px}
-#feed{position:absolute;left:50%;top:118px;transform:translateX(-50%);z-index:8;background:rgba(4,24,46,.92);border:1px solid #ffd34d;color:#fff;font-weight:800;padding:10px 20px;border-radius:99px;box-shadow:0 0 26px rgba(255,211,77,.55);white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis}
+#feed{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:8;background:rgba(4,24,46,.92);border:1px solid #ffd34d;color:#fff;font-weight:800;padding:10px 20px;border-radius:99px;box-shadow:0 0 26px rgba(255,211,77,.55);white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis}
