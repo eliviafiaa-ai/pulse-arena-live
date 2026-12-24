@@ -2,86 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Pulse Arena LIVE — Online Leaderboard Reflex Rush</title>
-<meta name="description" content="Pulse Arena is a 60-second booth reflex game: tap the pulses, chain combos, dodge the decoys. Built for event booths — instant to learn, hard to put down.">
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%2338b6ff' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23ffffff'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse Arena — moved</title>
+<meta http-equiv="refresh" content="0; url=https://eliviafiaa-ai.github.io/pulse-arena/">
+<style>body{background:#04101f;color:#eaf6ff;font-family:system-ui,sans-serif;text-align:center;padding:18vh 20px}a{color:#7fe7ff;font-weight:800}</style>
+<script>
+  // Pulse Arena LIVE merged into the main build — keep old links
+  // (including ?challenge=Name:Score) working.
+  location.replace("https://eliviafiaa-ai.github.io/pulse-arena/" + location.search + location.hash);
+</script>
 </head>
 <body>
-<main id="stage">
-  <canvas id="game" aria-label="Pulse Arena game canvas"></canvas>
-
-  <div id="hud" class="hidden">
-    <div class="hud-left">
-      <div class="hud-label">SCORE</div>
-      <div id="hud-score">0</div>
-      <div id="hud-combo"></div>
-    </div>
-    <div class="hud-center">
-      <div id="hud-time">60.0</div>
-      <div id="timebar"><div id="timebar-fill"></div></div>
-      <div id="hud-objective"></div>
-    </div>
-    <div class="hud-right">
-      <button id="btn-pause" class="icon-btn" title="Pause (P / Esc)" aria-label="Pause">⏸</button>
-      <button id="btn-music" class="icon-btn" title="Music on/off" aria-label="Music">🎵</button>
-      <button id="btn-mute" class="icon-btn" title="Mute SFX (M)" aria-label="Mute">🔊</button>
-    </div>
-  </div>
-
-  <section id="screen-menu" class="screen">
-    <div class="panel">
-      <div class="logo-ring" aria-hidden="true"><span></span></div>
-      <h1>PULSE<span>ARENA</span></h1>
-      <p class="tagline">🎯 <b>YOUR MISSION:</b> 60 seconds. Chase <b>👑 Legend 42,000</b>.<br>Beat the Booth Best. Don't touch the decoys.</p>
-      <div id="menu-missions" class="missions"></div>
-      <div class="how">
-        <div class="how-item"><span class="dot dot-blue"></span><b>Tap pulses</b><small>100 pts · faster = more</small></div>
-        <div class="how-item"><span class="dot dot-gold"></span><b>Gold pulse</b><small>300 pts · rare &amp; quick</small></div>
-        <div class="how-item"><span class="dot dot-red">✕</span><b>Decoy</b><small>−150 pts · combo lost</small></div>
-        <div class="how-item"><span class="dot dot-blue">🛡</span><b>Shield</b><small>saves your streak once · gold zaps ⚡ chain bonus</small></div>
-      </div>
-      <button id="btn-start" class="big-btn">▶&nbsp; START — 60s</button>
-      <p class="hint">Mouse / touch to tap · Arrow keys + Space also work · P pause · M mute</p>
-      <div id="live-status" class="live-status">🌐 Connecting to live leaderboard…</div>
-      <div id="menu-live" class="board"></div>
-      <div id="menu-board" class="board"></div>
-    </div>
-  </section>
-
-  <section id="screen-count" class="screen hidden"><div id="count-num">3</div></section>
-
-  <section id="screen-pause" class="screen hidden">
-    <div class="panel">
-      <h2>PAUSED</h2>
-      <button id="btn-resume" class="big-btn">▶&nbsp; RESUME</button>
-      <button id="btn-restart-pause" class="ghost-btn">↻ Restart run</button>
-      <button id="btn-quit-pause" class="ghost-btn">✕ Quit to menu</button>
-    </div>
-  </section>
-
-  <section id="screen-over" class="screen hidden">
-    <div class="panel">
-      <div class="hud-label">TIME!</div>
-      <div id="final-score">0</div>
-      <div id="final-stats"></div>
-      <div id="name-row">
-        <input id="player-name" maxlength="12" placeholder="Your name for the board" autocomplete="off">
-        <button id="btn-save-score" class="small-btn">Save score</button>
-      </div>
-      <div id="over-live" class="board"></div>
-      <button id="btn-challenge" class="ghost-btn">⚔️ Copy challenge link for a friend</button>
-      <div id="over-board" class="board"></div>
-      <button id="btn-again" class="big-btn">↻&nbsp; PLAY AGAIN</button>
-      <button id="btn-menu" class="ghost-btn">Menu</button>
-    </div>
-  </section>
-
-  <div id="feed" class="hidden"></div>
-  <div id="attract" class="hidden">👆 TAP TO PLAY — 60-SECOND REFLEX RUSH</div>
-</main>
-<script src="js/nostr.js"></script>
-<script src="js/game.js"></script>
+<h1>🎯 Pulse Arena moved</h1>
+<p>The LIVE build merged into the main game — one version, with the online leaderboard built in.</p>
+<p><a href="https://eliviafiaa-ai.github.io/pulse-arena/">Play Pulse Arena →</a></p>
 </body>
 </html>
